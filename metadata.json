@@ -1,0 +1,8 @@
+{
+  "name": "RL EXPRESS Delivery Optimizer",
+  "description": "A high-performance delivery optimization app for RL EXPRESS with real-time routing, photo verification, and administrative controls. Built with a sleek red and black minimalist aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
